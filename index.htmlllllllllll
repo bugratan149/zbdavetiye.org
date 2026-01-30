@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Zeynep & Berkan Nişan Davetiyesi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  background: #f5efe6;
+  color: #4b3f35;
+  scroll-behavior: smooth;
+}
+
+/* TAM EKRAN BÖLÜM */
+.section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+}
+
+/* AÇILIŞ */
+.hero {
+  background:
+  linear-gradient(rgba(245,239,230,0.85), rgba(245,239,230,0.85)),
+  url('https://images.unsplash.com/photo-1520854221256-17451cc331bf');
+  background-size: cover;
+  background-position: center;
+}
+
+.save {
+  letter-spacing: 4px;
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+.names {
+  font-family: 'Great Vibes', cursive;
+  font-size: 64px;
+  margin: 10px 0;
+}
+
+.line {
+  width: 120px;
+  height: 2px;
+  background: #c8a96a;
+  margin: 20px 0;
+}
+
+/* DAVET METNİ */
+.invite {
+  font-size: 20px;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+/* TARİH SAAT */
+.date-card {
+  background: #fffaf3;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.07);
+  border: 1px solid #e7d9c5;
+}
+
+.date {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.time {
+  font-size: 40px;
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+.mini-line {
+  width: 60px;
+  height: 2px;
+  background: #c8a96a;
+  margin: 15px auto;
+}
+
+/* ADRES */
+.address {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* HARİTA */
+.map iframe {
+  width: 95%;
+  height: 380px;
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* MOBİL BÜYÜTME */
+@media(max-width:600px){
+  .names {font-size: 52px;}
+  .invite {font-size: 18px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1. SAYFA -->
+<div class="section hero">
+  <p class="save">SAVE THE DATE</p>
+  <div class="names">Zeynep & Berkan</div>
+  <div class="line"></div>
+</div>
+
+<!-- 2. SAYFA -->
+<div class="section">
+  <p class="invite">
+  Bu özel günümüzde sizleri aramızda görmekten mutluluk duyarız…
+  </p>
+</div>
+
+<!-- 3. SAYFA -->
+<div class="section">
+  <div class="date-card">
+    <div class="date">14 ŞUBAT | CUMARTESİ</div>
+    <div class="time">13:00</div>
+    <div class="mini-line"></div>
+    <div>Nişan Töreni</div>
+  </div>
+</div>
+
+<!-- 4. SAYFA -->
+<div class="section">
+  <div class="address">
+    <b>Bal Event</b><br>
+    Mermeroğlu Cd. No:61 D:5<br>
+    Bağlıca – Etimesgut
+  </div>
+</div>
+
+<!-- 5. SAYFA -->
+<div class="section map">
+  <iframe src="https://www.google.com/maps?q=Bağlıca Etimesgut&output=embed"></iframe>
+</div>
+
+</body>
+</html>
